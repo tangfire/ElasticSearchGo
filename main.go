@@ -2,6 +2,7 @@ package main
 
 import (
 	"ElasticSearchGo/core"
+	"ElasticSearchGo/docs"
 	"ElasticSearchGo/global"
 	"fmt"
 )
@@ -13,6 +14,13 @@ func main() {
 	core.EsConnect()
 
 	fmt.Println(global.ESClient)
+
+	//indexs.CreateIndex()
+	//
+	//fmt.Println("索引创建成功")
+
+	//docs.DocCreate()
+	docs.DocDelete()
 }
 
 //TIP See GoLand help at <a href="https://www.jetbrains.com/help/go/">jetbrains.com/help/go/</a>.
